@@ -23,10 +23,13 @@ Web personal hecha con **React + TypeScript + Vite** que funciona como CV online
 
 | Documento | Contenido |
 | --- | --- |
+| `AGENTS.md` | Contexto para IA y para retomar el desarrollo |
 | [docs/FUNCIONALIDADES.md](./docs/FUNCIONALIDADES.md) | Secciones, idiomas, tema, accesibilidad y CV para imprimir |
 | [docs/TECNOLOGIAS.md](./docs/TECNOLOGIAS.md) | Lenguajes, stack y herramientas de calidad |
 | [docs/ARQUITECTURA.md](./docs/ARQUITECTURA.md) | Carpetas, flujo de los datos y decisiones de diseño |
 | [docs/DESPLIEGUE.md](./docs/DESPLIEGUE.md) | Vercel y dominio |
+| [docs/ROADMAP.md](./docs/ROADMAP.md) | Fase 0 de homogeneización y siguientes pasos |
+| [docs/ESTANDARES.md](./docs/ESTANDARES.md) | Estándares de código comunes a todos mis proyectos |
 | [CONTRIBUTING.md](./CONTRIBUTING.md) | Ramas (`master`, `develop`, `feature/*`) y cómo publicar una versión |
 
 ## Comandos

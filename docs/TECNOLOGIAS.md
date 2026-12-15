@@ -33,3 +33,15 @@ En producción solo hay dos dependencias: `react` y `react-dom`.
 | `npm run quality` | Tests + Lighthouse en móvil y escritorio (mediana de 3) + peso gzip; guarda las cifras en `src/data/quality.json` para la página *Cómo está hecha* |
 | **GitHub Actions** | *Quality* (tests, build y Lighthouse) en cada push y pull request; *Deploy* publica `master` |
 | **Vercel** (plan Pro) | Hosting estático en adrianmartinezmedina.dev |
+
+## Instalación y configuración
+
+**Requisitos**: Node 22+ y npm. Para `npm run quality`, Chrome o Edge (o `CHROME_PATH`).
+
+```bash
+npm install          # instala y activa el hook de Git (.githooks)
+npm run dev          # http://localhost:5173
+```
+
+No hay variables de entorno ni secretos: es una web estática. El contenido se edita en `src/data/` (ver
+[README](../README.md#cómo-editar-el-contenido)). Publicación: [DESPLIEGUE.md](./DESPLIEGUE.md).
